@@ -6,9 +6,9 @@ require (
 	github.com/nats-io/nats-server/v2 v2.15.3
 	github.com/nats-io/nats.go v1.56.0
 	github.com/nats-io/nkeys v0.4.17
-	github.com/nexssp/flow v0.105.0
+	github.com/nexssp/flow v0.111.0
 	github.com/nexssp/kernel v1.0.0
-	github.com/nexssp/transport v0.22.1
+	github.com/nexssp/transport v0.24.0
 )
 
 require (
