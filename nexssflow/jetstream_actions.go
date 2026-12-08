@@ -203,6 +203,7 @@ func jetStreamActions(tr *tnats.Transport, cfg Config) []action.AnyAction {
 		objectPutAction(tr, cfg),
 		objectGetAction(tr, cfg),
 		objectDeleteAction(tr, cfg),
+		agentRunEventAction(tr, cfg),
 	}
 }
 

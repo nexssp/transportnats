@@ -52,8 +52,8 @@ Typed route modifiers bind Kernel actions to Core NATS, JetStream, or NATS Micro
 
 | Package | Purpose |
 | --- | --- |
-| [`tnats`](tnats/) | Core NATS Pub/Sub and queue groups, request/reply, JetStream durable work and pull consumers, KV and ObjectStore read/write helpers and watchers, NATS Micro services, codecs, security options, and idempotency coordination. |
-| [`nexssflow`](nexssflow/) | Nexss Flow bundle with NATS publish/request and durable publishing, JetStream KV/ObjectStore actions, and NATS route modifiers. |
+| [`tnats`](tnats/) | Core NATS Pub/Sub and queue groups, request/reply, JetStream durable work and pull consumers, Agent run events, KV and ObjectStore read/write helpers and watchers, NATS Micro services, codecs, security options, and idempotency coordination. |
+| [`nexssflow`](nexssflow/) | Nexss Flow bundle with NATS publish/request and durable publishing, Agent run-event publishing, JetStream KV/ObjectStore actions, and NATS route modifiers. |
 
 ### Delivery semantics
 
@@ -64,9 +64,12 @@ Typed route modifiers bind Kernel actions to Core NATS, JetStream, or NATS Micro
 | `tnats.Request(subject, timeout)` | Request-scoped RPC | Synchronous service calls |
 | `tnats.DurableWork(...)` | JetStream, at-least-once, ACK/NAK and optional DLQ | Work that must be retried or recovered |
 | `tnats.Consumer(...)` | JetStream pull consumer with configurable delivery and ACK policies | Replay, filtering, and controlled consumption |
+| `Transport.PublishAgentRunEvent(event)` | JetStream, at-least-once, seven-day maximum age | Shared metadata-only Agent run events |
 | `tnats.KV(...)` | JetStream value updates; delete/purge markers are ignored | Configuration changes |
 | `tnats.ObjectStore(...)` | JetStream object PUT and DELETE events | Object lifecycle events |
 | `tnats.Service(...)` | NATS Micro discovery and RPC | Broker-native service endpoints |
+
+`PublishAgentRunEvent` writes the version-1 envelope to `agents.run.events.v1` in `AGENTS_RUN_EVENTS`. The caller must set `version` to `1` and provide `message_id`, `run_id`, `agent_id`, opaque `workspace_id`, `kind`, and the monotonically increasing `sequence`; neither the `tnats` API nor the NFlow action invents provenance or enforces sequence ordering across producers. The payload must be a JSON object containing metadata only—raw command output and host paths are prohibited, but their semantic absence cannot be inferred from arbitrary JSON, so sanitization is the caller's responsibility. The stream is file-backed with limits retention and a seven-day `MaxAge`; a pre-existing stream with a different configuration is rejected. `message_id` is also sent as JetStream's deduplication key, whose window is bounded and does not provide exactly-once processing. The `nats.publish_agent_run_event` NFlow action accepts the same envelope and forwards it to this API unchanged.
 
 For `Consumer` and `DurableWork` without result envelopes, `MaxDeliver` limits action executions; JetStream redelivery itself remains unlimited so a failed dead-letter publish can be retried without discarding the original message. Durable result mode counts every redelivery, including those caused by transient infrastructure failures, toward its configured threshold. Messages are terminated only after the dead-letter publish succeeds. A consumer using `AckNone` cannot be combined with a dead-letter subject because it cannot safely redeliver on failure.
 
