@@ -1,0 +1,180 @@
+{
+  "last_run": "2026-12-09T12:33:24.2687414Z",
+  "files": {
+    "cost/.gitattributes": {
+      "hash": "2b0b0c65af2817f5c8f3387f4ba4b162147077b88fd4719377e835b22682610e",
+      "mod_time": "2026-09-10T09:41:21+02:00",
+      "size": 120
+    },
+    "cost/.github/workflows/ci.yml": {
+      "hash": "2242cf8f39fa7cdc6083620669f1709d36765b71ea10babe7ee3c181db990ae4",
+      "mod_time": "2026-10-29T08:24:01.2144627+01:00",
+      "size": 2367
+    },
+    "cost/.gitignore": {
+      "hash": "b4578de2bb04dcf380f9897f15861b33d1e02563900aa6342aecef63e16e5e0d",
+      "mod_time": "2026-10-08T16:49:09.7053706+02:00",
+      "size": 479
+    },
+    "cost/.golangci.yml": {
+      "hash": "a2ceab0e11f78fbc2054504800553afd215cebc3296eb393825ab416a231f340",
+      "mod_time": "2026-10-29T07:46:48.7823038+01:00",
+      "size": 4503
+    },
+    "cost/.pre-commit-config.yaml": {
+      "hash": "11305a35e6752e3eaf245c70f305899caf865df4a7aa1bed26f4910929406d2f",
+      "mod_time": "2026-10-11T18:58:36.2399511+02:00",
+      "size": 635
+    },
+    "cost/CONTRIBUTING.md": {
+      "hash": "584d1e91c8d4c52a897dc286e0b42b7a7c6273cce90a0a755166a1f5ef5f6311",
+      "mod_time": "2026-09-10T10:44:50.1223977+02:00",
+      "size": 1032
+    },
+    "cost/LICENSE": {
+      "hash": "ef50ded827e8ff76203649dd41316af0b83e4915891be0733fc87ead4781324d",
+      "mod_time": "2026-09-10T09:41:21+02:00",
+      "size": 11275
+    },
+    "cost/NOTICE": {
+      "hash": "707856ae77f6cf9a873a9b3dfb4f3552c8bfb8cc97850d728f14a7267f75082a",
+      "mod_time": "2026-09-22T14:07:15.2838611+02:00",
+      "size": 126
+    },
+    "cost/README.md": {
+      "hash": "6eee9208aa103f6d00b3a1853af1525f5e10e34a9c9d592fe9146af96693c6cc",
+      "mod_time": "2026-09-10T12:24:52.2777628+02:00",
+      "size": 5273
+    },
+    "cost/Taskfile.yml": {
+      "hash": "7d0b280b776265196f156f6ea9fa1b42856130c9f21eefbe8c6588bf6c056f5b",
+      "mod_time": "2026-10-26T09:19:56.7762121+01:00",
+      "size": 3140
+    },
+    "cost/adapters/kernel/go.mod": {
+      "hash": "fca00db501c863d4615ba2c17cc227435faaecc46e7968e52a9963347b3fa7a2",
+      "mod_time": "2026-11-25T21:26:36.3648005+01:00",
+      "size": 225
+    },
+    "cost/adapters/kernel/guard.go": {
+      "hash": "1265650ff81d26f53f8672fecd1895ffe10fc8588c2acc3570f96d28dd6c095e",
+      "mod_time": "2026-11-06T14:12:40.2696977+01:00",
+      "size": 3360
+    },
+    "cost/adapters/postgres/go.mod": {
+      "hash": "89f0a5a3ee73a297c4a4bb4aa86deab8e2cc968f0b20c77564a0d7f1f7a7faad",
+      "mod_time": "2026-11-24T19:11:13.2947253+01:00",
+      "size": 489
+    },
+    "cost/adapters/postgres/ledger.go": {
+      "hash": "5dfa9bfeaf7b37dcda547e816b67cd7cfffa42d0d38ce9fc5ce9694dbeb4d90a",
+      "mod_time": "2026-10-08T18:40:40+02:00",
+      "size": 9804
+    },
+    "cost/adapters/redis/go.mod": {
+      "hash": "c08cb22f271bbb5b91ef8c3a7e756c941faeae0e026afbcb8229cc058d7edf80",
+      "mod_time": "2026-11-24T19:11:26.3793739+01:00",
+      "size": 406
+    },
+    "cost/adapters/redis/ledger.go": {
+      "hash": "f57aeb191b49ca1277c7d2737f59f49a10e7a6c8da1e61c8fff825f7d3c1c55a",
+      "mod_time": "2026-11-06T14:12:40.2823782+01:00",
+      "size": 6994
+    },
+    "cost/currency.go": {
+      "hash": "36cf6d76cf488fee6648c3175f6c63474df9f47f8283ebc8d4e46e0522c0d992",
+      "mod_time": "2026-09-18T13:35:33.5343261+02:00",
+      "size": 1872
+    },
+    "cost/docs/architecture.md": {
+      "hash": "dc7b7e3d862f6aa21ee0f15488cc1df28d60ae88fd440d64138b0f39adc1f8f3",
+      "mod_time": "2026-09-10T10:10:19+02:00",
+      "size": 1316
+    },
+    "cost/docs/extending.md": {
+      "hash": "3b8c6bd2758d75d4b85f39c599375f9e0f79325bbb05eeb29755fe85db188e4b",
+      "mod_time": "2026-09-10T10:10:26+02:00",
+      "size": 1590
+    },
+    "cost/docs/semantics.md": {
+      "hash": "63db33a65713c98836e2a701aa4ba389eaa3c49d9cda03433839d6f2c7987753",
+      "mod_time": "2026-09-10T10:23:11+02:00",
+      "size": 1548
+    },
+    "cost/entry.go": {
+      "hash": "8a5378549275f80eef02d957b3e46ea909403717743416009c5e03d0a051dbdb",
+      "mod_time": "2026-09-18T13:35:33.5343261+02:00",
+      "size": 497
+    },
+    "cost/errors.go": {
+      "hash": "f94f290422fd5378c142be3304da0982134004ef2e21b2b36a82fed9bce204d8",
+      "mod_time": "2026-09-10T12:19:33.1851118+02:00",
+      "size": 799
+    },
+    "cost/go.mod": {
+      "hash": "bcf3618b9599fe56a04bca08fef439a7a74d0f965b86d7b5bc88c540a2f69c57",
+      "mod_time": "2026-12-07T22:30:07.4330679+01:00",
+      "size": 1594
+    },
+    "cost/ledger.go": {
+      "hash": "a974aa263f3f7bc918d4d75a853f8ab07b5206c7313b0165319528bbc628f3f5",
+      "mod_time": "2026-09-18T13:35:33.5343261+02:00",
+      "size": 2874
+    },
+    "cost/nexssflow/README.md": {
+      "hash": "5f2890c2f8e6a9b70bd2649ba2d6a0b21351e1a95a7eacd598a0e42273cd2fc3",
+      "mod_time": "2026-11-20T18:40:33.9670858+01:00",
+      "size": 13744
+    },
+    "cost/nexssflow/dynamic_guard.go": {
+      "hash": "c0ae177a664bb451efc344c525f6b76f1737d817dfe3e4efee98dfbac8e96df8",
+      "mod_time": "2026-10-29T07:38:43.7574493+01:00",
+      "size": 2748
+    },
+    "cost/nexssflow/estimate.go": {
+      "hash": "5e5acc9d01cbb4dd86fbad485858dea87e80478f34b13675275b75b3da725a6b",
+      "mod_time": "2026-10-17T11:08:20+02:00",
+      "size": 4106
+    },
+    "cost/nexssflow/library.go": {
+      "hash": "d31a6749cc10a3fe019a0db5b930aa7d2706308b80b7d7f5bc969d7bc38073cd",
+      "mod_time": "2026-10-29T07:38:43.7695718+01:00",
+      "size": 8492
+    },
+    "cost/nexssflow/postgres.go": {
+      "hash": "7cdea578fef0af3d6d3c3b3330f39fdaaebac888de805297605675837acdb24b",
+      "mod_time": "2026-10-29T07:38:43.7855596+01:00",
+      "size": 14439
+    },
+    "cost/nexssflow/report.go": {
+      "hash": "ac5297e58d4295c37081ec5008bfd8c1744ebcf8a01a36945478f1d51afa9831",
+      "mod_time": "2026-10-29T07:38:43.7954481+01:00",
+      "size": 1712
+    },
+    "cost/nexssflow/storage_backend.go": {
+      "hash": "2e8e4c22b83ec6bf313a043befd9a789c7887b3c7355bcabaaa71fc79e423849",
+      "mod_time": "2026-10-29T07:39:15.9912492+01:00",
+      "size": 13585
+    },
+    "cost/nexssflow/wallet.go": {
+      "hash": "4df21af725a635a4a3b54368f0c593eac100976ea8cde376a9da2047c6b297c2",
+      "mod_time": "2026-10-08T19:17:16+02:00",
+      "size": 11814
+    },
+    "cost/reservation.go": {
+      "hash": "54211333daa71f5f0fbd98180470516129d2891c4d63b53d68b71f1364cc4020",
+      "mod_time": "2026-09-10T12:28:30.3014592+02:00",
+      "size": 834
+    },
+    "cost/reserver.go": {
+      "hash": "cdc230e1be01722a0fd9aa67a3070d66d05191e319280d1a9e6e6af2ac798b6e",
+      "mod_time": "2026-09-10T12:01:53.2076362+02:00",
+      "size": 510
+    },
+    "cost/testkit/contract.go": {
+      "hash": "9523edb982b42fd2833230b0d69e86b77e7d353ecc0744e531464797f31668f7",
+      "mod_time": "2026-09-10T13:02:07.5254637+02:00",
+      "size": 1346
+    }
+  }
+}
